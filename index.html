@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-BR">
+  <!-- Define o idioma principal da página como português brasileiro -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Define o conjunto de caracteres como UTF-8, aceitando acentuação -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Faz o layout se adaptar a dispositivos móveis -->
+    <title>Adivinhe o Pokémon</title>
+    <!-- Define o título que aparece na aba do navegador -->
+  </head>
+
+  <body>
+    <!-- Estrutura do corpo da página (já vimos no passo anterior) -->
+
+    <h1>Adivinhe o Pokémon</h1>
+
+    <div id="jogo">
+      <!-- Área que contém o jogo completo -->
+      <div id="dicas"></div>
+      <!-- Aqui aparecerão as dicas -->
+      <img id="imagem-pokemon" src="" alt="Imagem do Pokémon" />
+      <!-- Imagem do Pokémon (inicialmente vazia) -->
+
+      <input
+        type="text"
+        id="entrada-palpite"
+        placeholder="Digite o nome do Pokémon"
+      />
+      <!-- Campo de texto onde o jogador digita o palpite -->
+
+      <button id="botao-palpite">Enviar Palpite</button>
+      <!-- Botão para enviar o palpite -->
+
+      <div id="resultado"></div>
+      <!-- Onde será exibido se o palpite foi certo ou errado -->
+    </div>
+    <!-- ==================== SCRIPT DE FUNCIONAMENTO DO JOGO ==================== -->
+    <script src="script.js"></script>
+  </body>
+</html>

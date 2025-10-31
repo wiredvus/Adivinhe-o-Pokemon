@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap");
+
+/* ==================== ESTILOS GERAIS ==================== */
+body {
+  font-family: Arial, sans-serif;
+  /* Fonte principal */
+  background-image: url("bg.jpg");
+  background-size: cover;
+  /* Cor de fundo clara */
+  display: flex;
+  /* Ativa Flexbox para alinhamento */
+  flex-direction: column;
+  /* Organiza os filhos em coluna (um embaixo do outro) */
+  align-items: center;
+  /* Centraliza o conteúdo horizontalmente */
+  justify-content: center;
+  /* Centraliza o conteúdo verticalmente */
+  height: 100vh;
+  /* Altura igual a 100% da altura da tela */
+  margin: 0;
+  /* Remove margens padrão */
+}
+
+h1 {
+  color: #181818;
+  /* Cor escura para o título */
+  margin-bottom: 20px;
+  /* Espaço abaixo do título */
+  font-family: "Poppins", serif;
+  font-size: 32px;
+}
+
+/* ==================== ESTILOS DO CONTAINER DO JOGO ==================== */
+#jogo {
+  width: 450px;
+  padding: 30px;
+  margin: 20px auto;
+  border-radius: 20px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.15); /* leve transparência */
+  backdrop-filter: blur(12px); /* desfocar o fundo */
+  -webkit-backdrop-filter: blur(12px); /* compatibilidade */
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ==================== ESTILO DAS DICAS ==================== */
+#dicas {
+  margin-bottom: 20px;
+  /* Espaço abaixo das dicas */
+}
+
+#dicas p {
+  margin: 5px 0;
+  /* Espaço vertical entre parágrafos */
+  color: #000000;
+  /* Cor do texto das dicas */
+  font-size: 18px;
+}
+
+#dicas p strong {
+  color: #181818;
+  /* Cor mais forte para os títulos das dicas */
+  font-family: "Vollkorn", serif;
+}
+
+/* ==================== ESTILO DA IMAGEM DO POKÉMON ==================== */
+#imagem-pokemon {
+  width: 150px;
+  /* Largura da imagem */
+  height: 150px;
+  /* Altura da imagem */
+  margin: 10px auto;
+  /* Espaço vertical e centralização */
+  filter: blur(5px) grayscale(100%) brightness(0) contrast(200%);
+  /* Aplica um filtro para deixar a imagem desfocada e escurecida (silhueta) */
+  opacity: 0.7;
+  /* Deixa a imagem semi-transparente */
+  border-radius: 10px;
+  /* Bordas arredondadas */
+  pointer-events: none;
+  pointer-events: none;
+  /* Impede interações com a imagem */
+  /* Bloqueia arraste em navegadores modernos */
+  -webkit-user-drag: none;
+  /* Para compatibilidade com Safari */
+  -webkit-touch-callout: none;
+  /* Impede menu de contexto no iOS */
+  -webkit-user-select: none;
+  /* Impede seleção de texto no Safari */
+  -moz-user-select: none;
+  /* Impede seleção no Firefox */
+  -ms-user-select: none;
+  /* Para Internet Explorer */
+  user-select: none;
+  /* Padrão moderno */
+}
+
+/* ==================== ESTILO DO INPUT E BOTÃO ==================== */
+#entrada-palpite {
+  padding: 10px;
+  /* Espaçamento interno */
+  width: calc(100% - 120px);
+  /* Calcula o tamanho relativo ao container */
+  border: 1px solid #ccc;
+  /* Borda cinza clara */
+  border-radius: 8px;
+  /* Bordas arredondadas */
+  margin-top: 10px;
+  margin-bottom: 15px;
+  /* Espaço abaixo do input */
+  border: none;
+  outline: none;
+}
+
+#botao-palpite {
+  padding: 10px 20px;
+  /* Espaçamento interno */
+  background-color: #2b2b2b;
+  /* Azul vibrante */
+  color: #fff;
+  /* Texto branco */
+  border: none;
+  /* Sem borda */
+  border-radius: 8px;
+  /* Bordas arredondadas */
+  cursor: pointer;
+  /* Cursor de mãozinha */
+  transition: all 0.3s;
+}
+
+#botao-palpite:hover {
+  background-color: #444;
+  /* Azul mais escuro no hover */
+  transform: scale(1.05);
+}
+
+/* ==================== ESTILO DO RESULTADO DO PALPITE ==================== */
+#resultado {
+  margin-top: 20px;
+  /* Espaço acima */
+  font-weight: bold;
+  /* Texto em negrito */
+}
+
+/* Estilos condicionais para acerto e erro */
+#resultado.certo {
+  color: green;
+  /* Verde para resposta certa */
+}
+
+#resultado.errado {
+  color: red;
+  /* Vermelho para resposta errada */
+}
